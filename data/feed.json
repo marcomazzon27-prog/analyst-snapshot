@@ -4910,16 +4910,6 @@
 "link": "#/t/AMP.MI"
 },
 {
-"id": "short-FCA-GB00BNK9TP58-Totale dichiarato (aggregato FCA)-2026-10-30-0.9",
-"ts": "2026-11-12T20:06:54Z",
-"type": "short",
-"title": "Trustpilot: Totale dichiarato (aggregato FCA)",
-"text": "short da 1.10% a 0.90% (0.90%, FCA, 2026-10-30)",
-"date": "2026-10-30",
-"important": false,
-"link": "#/t/TRST.L"
-},
-{
 "id": "short-FCA-GB00BDCPN049-Totale dichiarato (aggregato FCA)-2026-11-03-2.64",
 "ts": "2026-11-12T20:06:54Z",
 "type": "short",
