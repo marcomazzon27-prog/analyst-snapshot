@@ -1,5 +1,305 @@
 [
 {
+"id": "short-FCA-GB00B019KW72-Totale dichiarato (aggregato FCA)-2026-11-24-7.29",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Sainsbury's: Totale dichiarato (aggregato FCA)",
+"text": "short da 7.57% a 7.29% (7.29%, FCA, 2026-11-24)",
+"date": "2026-11-24",
+"important": true,
+"link": "#/t/SBRY.L"
+},
+{
+"id": "short-FCA-GB0031743007-Totale dichiarato (aggregato FCA)-2026-11-24-3.47",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Burberry Group: Totale dichiarato (aggregato FCA)",
+"text": "short da 3.67% a 3.47% (3.47%, FCA, 2026-11-24)",
+"date": "2026-11-24",
+"important": true,
+"link": "#/t/BRBY.L"
+},
+{
+"id": "short-FCA-GB0002074580-Totale dichiarato (aggregato FCA)-2026-11-25-2.66",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Genus: Totale dichiarato (aggregato FCA)",
+"text": "short da 2.86% a 2.66% (2.66%, FCA, 2026-11-25)",
+"date": "2026-11-25",
+"important": true,
+"link": "#/t/GNS.L"
+},
+{
+"id": "short-FCA-GB0006825383-Totale dichiarato (aggregato FCA)-2026-11-25-7.8",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Persimmon: Totale dichiarato (aggregato FCA)",
+"text": "short da 8.07% a 7.80% (7.80%, FCA, 2026-11-25)",
+"date": "2026-11-25",
+"important": true,
+"link": "#/t/PSN.L"
+},
+{
+"id": "short-FCA-GB00BKFB1C65-Totale dichiarato (aggregato FCA)-2026-11-26-1.37",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "M&G: Totale dichiarato (aggregato FCA)",
+"text": "short da 1.27% a 1.37% (1.37%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/MNG.L"
+},
+{
+"id": "short-FCA-GB00BGDT3G23-Totale dichiarato (aggregato FCA)-2026-11-26-10.36",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Rightmove: Totale dichiarato (aggregato FCA)",
+"text": "short da 10.48% a 10.36% (10.36%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/RMV.L"
+},
+{
+"id": "short-FCA-GB0004270301-Totale dichiarato (aggregato FCA)-2026-11-26-0.66",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Hill & Smith: Totale dichiarato (aggregato FCA)",
+"text": "short da 0.46% a 0.66% (0.66%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": false,
+"link": "#/t/HILS.L"
+},
+{
+"id": "short-FCA-GB0005603997-Totale dichiarato (aggregato FCA)-2026-11-26-4.81",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Legal & General: Totale dichiarato (aggregato FCA)",
+"text": "short da 4.71% a 4.81% (4.81%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/LGEN.L"
+},
+{
+"id": "short-FCA-GB00B3MBS747-Totale dichiarato (aggregato FCA)-2026-11-26-10.4",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Ocado Group: Totale dichiarato (aggregato FCA)",
+"text": "short da 10.67% a 10.40% (10.40%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/OCDO.L"
+},
+{
+"id": "short-FCA-GB0004544929-Totale dichiarato (aggregato FCA)-2026-11-26-1.43",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Imperial Brands: Totale dichiarato (aggregato FCA)",
+"text": "short da 1.75% a 1.43% (1.43%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/IMB.L"
+},
+{
+"id": "short-FCA-GB0001638955-Totale dichiarato (aggregato FCA)-2026-11-26-2.18",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Wetherspoons: Totale dichiarato (aggregato FCA)",
+"text": "short da 1.98% a 2.18% (2.18%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/JDW.L"
+},
+{
+"id": "short-FCA-ES0177542018-Totale dichiarato (aggregato FCA)-2026-11-26-0.99",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "International Airlines Group: Totale dichiarato (aggregato FCA)",
+"text": "short da 1.10% a 0.99% (0.99%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": false,
+"link": "#/t/IAG.L"
+},
+{
+"id": "short-FCA-GB00BVYVFW23-Totale dichiarato (aggregato FCA)-2026-11-26-3.86",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Autotrader Group: Totale dichiarato (aggregato FCA)",
+"text": "short da 3.74% a 3.86% (3.86%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/AUTO.L"
+},
+{
+"id": "short-FCA-GB00B00FPT80-Totale dichiarato (aggregato FCA)-2026-11-26-2.44",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Chesnara: Totale dichiarato (aggregato FCA)",
+"text": "short da 2.54% a 2.44% (2.44%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/CSN.L"
+},
+{
+"id": "short-FCA-GB00BKDTK925-Totale dichiarato (aggregato FCA)-2026-11-26-4.94",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Trainline: Totale dichiarato (aggregato FCA)",
+"text": "short da 4.84% a 4.94% (4.94%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/TRN.L"
+},
+{
+"id": "short-FCA-DE0005200000-Totale dichiarato (aggregato FCA)-2026-11-26-2.05",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Beiersdorf: Totale dichiarato (aggregato FCA)",
+"text": "short da 1.98% a 2.05% (2.05%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/BEI.DE"
+},
+{
+"id": "short-FCA-GB00B8C3BL03-Totale dichiarato (aggregato FCA)-2026-11-26-0.74",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Sage Group: Totale dichiarato (aggregato FCA)",
+"text": "short da 0.54% a 0.74% (0.74%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": false,
+"link": "#/t/SGE.L"
+},
+{
+"id": "short-FCA-GB00BP0RGD03-Totale dichiarato (aggregato FCA)-2026-11-26-4.24",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Berkeley Group Holdings: Totale dichiarato (aggregato FCA)",
+"text": "short da 4.36% a 4.24% (4.24%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/BKG.L"
+},
+{
+"id": "short-FCA-GB0030913577-Totale dichiarato (aggregato FCA)-2026-11-26-2.42",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "BT Group: Totale dichiarato (aggregato FCA)",
+"text": "short da 2.53% a 2.42% (2.42%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/BT-A.L"
+},
+{
+"id": "short-FCA-GB00B82YXW83-Totale dichiarato (aggregato FCA)-2026-11-26-1.96",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Vesuvius: Totale dichiarato (aggregato FCA)",
+"text": "short da 2.10% a 1.96% (1.96%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/VSVS.L"
+},
+{
+"id": "short-FCA-GB00B1YW4409-Totale dichiarato (aggregato FCA)-2026-11-26-1.22",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "3i: Totale dichiarato (aggregato FCA)",
+"text": "short da 1.02% a 1.22% (1.22%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/III.L"
+},
+{
+"id": "short-FCA-GG00BMD8MJ76-Totale dichiarato (aggregato FCA)-2026-11-26-1.68",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Foresight Group: Totale dichiarato (aggregato FCA)",
+"text": "short da 1.50% a 1.68% (1.68%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/FSG.L"
+},
+{
+"id": "short-FCA-GB0009292243-Totale dichiarato (aggregato FCA)-2026-11-26-1.17",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Victrex: Totale dichiarato (aggregato FCA)",
+"text": "short da 0.96% a 1.17% (1.17%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/VCT.L"
+},
+{
+"id": "short-FCA-GB00BYN59130-Totale dichiarato (aggregato FCA)-2026-11-26-8.98",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Domino's Pizza: Totale dichiarato (aggregato FCA)",
+"text": "short da 9.35% a 8.98% (8.98%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/DOM.L"
+},
+{
+"id": "short-FCA-GB0009465807-Totale dichiarato (aggregato FCA)-2026-11-26-9.54",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Weir: Totale dichiarato (aggregato FCA)",
+"text": "short da 9.30% a 9.54% (9.54%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/WEIR.L"
+},
+{
+"id": "short-FCA-GB00BL6K5J42-Totale dichiarato (aggregato FCA)-2026-11-26-1.61",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Endeavour Mining: Totale dichiarato (aggregato FCA)",
+"text": "short da 1.72% a 1.61% (1.61%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/EDV.L"
+},
+{
+"id": "short-FCA-GB00B1WY2338-Totale dichiarato (aggregato FCA)-2026-11-26-2.45",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Smiths Group: Totale dichiarato (aggregato FCA)",
+"text": "short da 2.54% a 2.45% (2.45%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": true,
+"link": "#/t/SMIN.L"
+},
+{
+"id": "short-FCA-GB00BL6C2002-Totale dichiarato (aggregato FCA)-2026-11-26-0.51",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Wickes: Totale dichiarato (aggregato FCA)",
+"text": "short da 0.61% a 0.51% (0.51%, FCA, 2026-11-26)",
+"date": "2026-11-26",
+"important": false,
+"link": "#/t/WIX.L"
+},
+{
+"id": "short-FCA-GB00B1ZBKY84-Totale dichiarato (aggregato FCA)-2026-11-27-3.44",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "MONY Group: Totale dichiarato (aggregato FCA)",
+"text": "short da 3.55% a 3.44% (3.44%, FCA, 2026-11-27)",
+"date": "2026-11-27",
+"important": true,
+"link": "#/t/MONY.L"
+},
+{
+"id": "short-FCA-GB00BG5KQW09-Totale dichiarato (aggregato FCA)-2026-11-27-21.42",
+"ts": "2026-11-30T13:59:23Z",
+"type": "short",
+"title": "Ceres Power: Totale dichiarato (aggregato FCA)",
+"text": "short da 21.83% a 21.42% (21.42%, FCA, 2026-11-27)",
+"date": "2026-11-27",
+"important": true,
+"link": "#/t/CWR.L"
+},
+{
 "id": "short-CONSOB-NL00150001Q9-Marshall Wace LLP-2026-11-26-1.96",
 "ts": "2026-11-27T23:33:13Z",
 "type": "short",
@@ -4698,295 +4998,5 @@
 "date": "2026-11-11",
 "important": true,
 "link": "#/t/HOC.L"
-},
-{
-"id": "short-FCA-GB00B01QGK86-Totale dichiarato (aggregato FCA)-2026-11-11-3.12",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "NCC Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 2.80% a 3.12% (3.12%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/NCC.L"
-},
-{
-"id": "short-FCA-GB00B1ZBKY84-Totale dichiarato (aggregato FCA)-2026-11-11-3.63",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "MONY Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 3.69% a 3.63% (3.63%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/MONY.L"
-},
-{
-"id": "short-FCA-GB0031743007-Totale dichiarato (aggregato FCA)-2026-11-11-4.87",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Burberry Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 4.99% a 4.87% (4.87%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/BRBY.L"
-},
-{
-"id": "short-FCA-GB0006825383-Totale dichiarato (aggregato FCA)-2026-11-11-8.72",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Persimmon: Totale dichiarato (aggregato FCA)",
-"text": "short da 8.53% a 8.72% (8.72%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/PSN.L"
-},
-{
-"id": "short-FCA-GB00B019KW72-Totale dichiarato (aggregato FCA)-2026-11-11-7.03",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Sainsbury's: Totale dichiarato (aggregato FCA)",
-"text": "short da 6.95% a 7.03% (7.03%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/SBRY.L"
-},
-{
-"id": "short-FCA-GB00B3MBS747-Totale dichiarato (aggregato FCA)-2026-11-11-10.59",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Ocado Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 10.73% a 10.59% (10.59%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/OCDO.L"
-},
-{
-"id": "short-FCA-GB00B6XZKY75-Totale dichiarato (aggregato FCA)-2026-11-11-1.08",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "A.G. Barr: Totale dichiarato (aggregato FCA)",
-"text": "short da 1.19% a 1.08% (1.08%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/BAG.L"
-},
-{
-"id": "short-FCA-GB00BL6C2002-Totale dichiarato (aggregato FCA)-2026-11-11-0.82",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Wickes: Totale dichiarato (aggregato FCA)",
-"text": "short da 0.92% a 0.82% (0.82%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": false,
-"link": "#/t/WIX.L"
-},
-{
-"id": "short-FCA-GG00B1W3VF54-Totale dichiarato (aggregato FCA)-2026-11-11-2.44",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Sirius Real Estate: Totale dichiarato (aggregato FCA)",
-"text": "short da 2.54% a 2.44% (2.44%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/SRE.L"
-},
-{
-"id": "short-FCA-GB00BJFFLV09-Totale dichiarato (aggregato FCA)-2026-11-11-3.74",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Croda International: Totale dichiarato (aggregato FCA)",
-"text": "short da 3.57% a 3.74% (3.74%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/CRDA.L"
-},
-{
-"id": "short-FCA-GB00BLDRH360-Totale dichiarato (aggregato FCA)-2026-11-11-2.38",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "OSB Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 1.98% a 2.38% (2.38%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/OSB.L"
-},
-{
-"id": "short-FCA-GB0001367019-Totale dichiarato (aggregato FCA)-2026-11-11-3.76",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "British Land: Totale dichiarato (aggregato FCA)",
-"text": "short da 3.51% a 3.76% (3.76%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/BLND.L"
-},
-{
-"id": "short-FCA-GB00B1KJJ408-Totale dichiarato (aggregato FCA)-2026-11-11-4.82",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Whitbread: Totale dichiarato (aggregato FCA)",
-"text": "short da 4.91% a 4.82% (4.82%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/WTB.L"
-},
-{
-"id": "short-FCA-GB0033195214-Totale dichiarato (aggregato FCA)-2026-11-11-9.73",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Kingfisher plc: Totale dichiarato (aggregato FCA)",
-"text": "short da 9.44% a 9.73% (9.73%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/KGF.L"
-},
-{
-"id": "short-FCA-GB00B0LCW083-Totale dichiarato (aggregato FCA)-2026-11-11-1.71",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Hikma Pharmaceuticals: Totale dichiarato (aggregato FCA)",
-"text": "short da 2.01% a 1.71% (1.71%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/HIK.L"
-},
-{
-"id": "short-CONSOB-IT0005366767-BlackRock Financial Management, Inc.-2026-11-12-0.57",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Nexi: BlackRock Financial Management, Inc.",
-"text": "short da 0.65% a 0.57% (0.57%, CONSOB, 2026-11-12)",
-"date": "2026-11-12",
-"important": false,
-"link": "#/t/NEXI.MI"
-},
-{
-"id": "short-CONSOB-IT0005599938-Capital Fund Management SA-2026-11-12-0.8",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Fincantieri: Capital Fund Management SA",
-"text": "short da 0.72% a 0.80% (0.80%, CONSOB, 2026-11-12)",
-"date": "2026-11-12",
-"important": false,
-"link": "#/t/FCT.MI"
-},
-{
-"id": "short-CONSOB-NL00150001Q9-Marshall Wace LLP-2026-11-12-2.11",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Stellantis: Marshall Wace LLP",
-"text": "short da 2.03% a 2.11% (2.11%, CONSOB, 2026-11-12)",
-"date": "2026-11-12",
-"important": true,
-"link": "#/t/STLAM.MI"
-},
-{
-"id": "short-CONSOB-IT0005119810-WorldQuant, LLC-2026-11-12-0.64",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Avio: WorldQuant, LLC",
-"text": "short da 0.58% a 0.64% (0.64%, CONSOB, 2026-11-12)",
-"date": "2026-11-12",
-"important": false,
-"link": "#/t/AVIO.MI"
-},
-{
-"id": "short-CONSOB-IT0005119810-Two Sigma Investments, LP-2026-11-12-1.15",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Avio: Two Sigma Investments, LP",
-"text": "short da 1.22% a 1.15% (1.15%, CONSOB, 2026-11-12)",
-"date": "2026-11-12",
-"important": true,
-"link": "#/t/AVIO.MI"
-},
-{
-"id": "short-CONSOB-IT0004056880-Capital Fund Management SA-2026-11-12-2.07",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Amplifon: Capital Fund Management SA",
-"text": "short da 1.91% a 2.07% (2.07%, CONSOB, 2026-11-12)",
-"date": "2026-11-12",
-"important": true,
-"link": "#/t/AMP.MI"
-},
-{
-"id": "short-FCA-GB00BDCPN049-Totale dichiarato (aggregato FCA)-2026-11-03-2.64",
-"ts": "2026-11-12T20:06:54Z",
-"type": "short",
-"title": "Coca-Cola Europacific Partners: Totale dichiarato (aggregato FCA)",
-"text": "short da 2.84% a 2.64% (2.64%, FCA, 2026-11-03)",
-"date": "2026-11-03",
-"important": true,
-"link": "#/t/CCEP.L"
-},
-{
-"id": "short-FCA-GB0009292243-Totale dichiarato (aggregato FCA)-2026-11-04-0.85",
-"ts": "2026-11-12T20:06:54Z",
-"type": "short",
-"title": "Victrex: Totale dichiarato (aggregato FCA)",
-"text": "short da 1.14% a 0.85% (0.85%, FCA, 2026-11-04)",
-"date": "2026-11-04",
-"important": true,
-"link": "#/t/VCT.L"
-},
-{
-"id": "short-FCA-GB0005576813-Totale dichiarato (aggregato FCA)-2026-11-06-4.97",
-"ts": "2026-11-12T20:06:54Z",
-"type": "short",
-"title": "Howdens Joinery: Totale dichiarato (aggregato FCA)",
-"text": "short da 5.26% a 4.97% (4.97%, FCA, 2026-11-06)",
-"date": "2026-11-06",
-"important": true,
-"link": "#/t/HWDN.L"
-},
-{
-"id": "short-FCA-GB0006776081-Totale dichiarato (aggregato FCA)-2026-11-06-5.19",
-"ts": "2026-11-12T20:06:54Z",
-"type": "short",
-"title": "Pearson plc: Totale dichiarato (aggregato FCA)",
-"text": "short da 5.39% a 5.19% (5.19%, FCA, 2026-11-06)",
-"date": "2026-11-06",
-"important": true,
-"link": "#/t/PSON.L"
-},
-{
-"id": "short-FCA-GB00BJHPLV88-Totale dichiarato (aggregato FCA)-2026-11-09-0.2",
-"ts": "2026-11-12T20:06:54Z",
-"type": "short",
-"title": "Ninety One: Totale dichiarato (aggregato FCA)",
-"text": "nuova posizione corta (0.20%, FCA, 2026-11-09)",
-"date": "2026-11-09",
-"important": false,
-"link": "#/t/N91.L"
-},
-{
-"id": "short-FCA-GB0004300496-Totale dichiarato (aggregato FCA)-2026-11-09-7.96",
-"ts": "2026-11-12T20:06:54Z",
-"type": "short",
-"title": "Pan African Resources: Totale dichiarato (aggregato FCA)",
-"text": "short da 7.87% a 7.96% (7.96%, FCA, 2026-11-09)",
-"date": "2026-11-09",
-"important": true,
-"link": "#/t/PAF.L"
-},
-{
-"id": "short-FCA-GB00B1WY2338-Totale dichiarato (aggregato FCA)-2026-11-10-1.74",
-"ts": "2026-11-12T20:06:54Z",
-"type": "short",
-"title": "Smiths Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 1.79% a 1.74% (1.74%, FCA, 2026-11-10)",
-"date": "2026-11-10",
-"important": true,
-"link": "#/t/SMIN.L"
-},
-{
-"id": "short-FCA-GB00BGDT3G23-Totale dichiarato (aggregato FCA)-2026-11-10-10.04",
-"ts": "2026-11-12T20:06:54Z",
-"type": "short",
-"title": "Rightmove: Totale dichiarato (aggregato FCA)",
-"text": "short da 9.95% a 10.04% (10.04%, FCA, 2026-11-10)",
-"date": "2026-11-10",
-"important": true,
-"link": "#/t/RMV.L"
 }
 ]
