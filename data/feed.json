@@ -1,5 +1,35 @@
 [
 {
+"id": "short-CONSOB-IT0005119810-Two Sigma Investments, LP-2026-11-27-0.69",
+"ts": "2026-12-01T05:53:55Z",
+"type": "short",
+"title": "Avio: Two Sigma Investments, LP",
+"text": "short da 0.77% a 0.69% (0.69%, CONSOB, 2026-11-27)",
+"date": "2026-11-27",
+"important": false,
+"link": "#/t/AVIO.MI"
+},
+{
+"id": "short-CONSOB-IT0004176001-AQR Capital Management, LLC-2026-11-27-0.6",
+"ts": "2026-12-01T05:53:55Z",
+"type": "short",
+"title": "Prysmian: AQR Capital Management, LLC",
+"text": "short da 0.50% a 0.60% (0.60%, CONSOB, 2026-11-27)",
+"date": "2026-11-27",
+"important": false,
+"link": "#/t/PRY.MI"
+},
+{
+"id": "short-CONSOB-NL0015435975-AQR Capital Management, LLC-2026-11-27-0.5",
+"ts": "2026-12-01T05:53:55Z",
+"type": "short",
+"title": "Campari: AQR Capital Management, LLC",
+"text": "nuova posizione corta (0.50%, CONSOB, 2026-11-27)",
+"date": "2026-11-27",
+"important": false,
+"link": "#/t/CPR.MI"
+},
+{
 "id": "short-FCA-GB00B019KW72-Totale dichiarato (aggregato FCA)-2026-11-24-7.29",
 "ts": "2026-11-30T13:59:23Z",
 "type": "short",
@@ -4968,35 +4998,5 @@
 "date": "2026-11-11",
 "important": true,
 "link": "#/t/MKS.L"
-},
-{
-"id": "short-FCA-GB0033147751-Totale dichiarato (aggregato FCA)-2026-11-11-3.58",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Bloomsbury Publishing: Totale dichiarato (aggregato FCA)",
-"text": "short da 3.68% a 3.58% (3.58%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/BMY.L"
-},
-{
-"id": "short-FCA-GB0004544929-Totale dichiarato (aggregato FCA)-2026-11-11-1.75",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Imperial Brands: Totale dichiarato (aggregato FCA)",
-"text": "short da 1.85% a 1.75% (1.75%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/IMB.L"
-},
-{
-"id": "short-FCA-GB00B1FW5029-Totale dichiarato (aggregato FCA)-2026-11-11-2.08",
-"ts": "2026-11-13T19:52:02Z",
-"type": "short",
-"title": "Hochschild Mining: Totale dichiarato (aggregato FCA)",
-"text": "short da 1.99% a 2.08% (2.08%, FCA, 2026-11-11)",
-"date": "2026-11-11",
-"important": true,
-"link": "#/t/HOC.L"
 }
 ]
