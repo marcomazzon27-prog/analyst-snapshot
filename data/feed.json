@@ -1,5 +1,45 @@
 [
 {
+"id": "short-AMF-FR0000121485-ILEX CAPITAL PARTNERS (UK) LLP-2026-12-11-0.8",
+"ts": "2026-12-15T12:04:42Z",
+"type": "short",
+"title": "Kering: ILEX CAPITAL PARTNERS (UK) LLP",
+"text": "short da 0.70% a 0.80% (0.80%, AMF, 2026-12-11)",
+"date": "2026-12-11",
+"important": false,
+"link": "#/t/KER.PA"
+},
+{
+"id": "short-CONSOB-IT0001233417-Two Sigma Investments, LP-2026-12-11-0.5",
+"ts": "2026-12-15T12:04:42Z",
+"type": "short",
+"title": "A2A: Two Sigma Investments, LP",
+"text": "nuova posizione corta (0.50%, CONSOB, 2026-12-11)",
+"date": "2026-12-11",
+"important": false,
+"link": "#/t/A2A.MI"
+},
+{
+"id": "short-CONSOB-IT0004965148-Ilex Capital Partners (UK) LLP-2026-12-11-2.0",
+"ts": "2026-12-15T12:04:42Z",
+"type": "short",
+"title": "Moncler: Ilex Capital Partners (UK) LLP",
+"text": "short da 2.19% a 2.00% (2.00%, CONSOB, 2026-12-11)",
+"date": "2026-12-11",
+"important": true,
+"link": "#/t/MONC.MI"
+},
+{
+"id": "short-AMF-FR0000051807-POINT72 ASSET MANAGEMENT, L.P.-2026-12-11-1.72",
+"ts": "2026-12-15T12:04:42Z",
+"type": "short",
+"title": "Teleperformance: POINT72 ASSET MANAGEMENT, L.P.",
+"text": "short da 1.65% a 1.72% (1.72%, AMF, 2026-12-11)",
+"date": "2026-12-11",
+"important": true,
+"link": "#/t/TEP.PA"
+},
+{
 "id": "short-FCA-GB00B1ZBKY84-Totale dichiarato (aggregato FCA)-2026-12-01-2.28",
 "ts": "2026-12-14T14:31:13Z",
 "type": "short",
@@ -4958,45 +4998,5 @@
 "date": "2026-11-25",
 "important": true,
 "link": "#/t/BLND.L"
-},
-{
-"id": "short-FCA-GB00BG5KQW09-Totale dichiarato (aggregato FCA)-2026-11-26-21.83",
-"ts": "2026-11-27T12:45:32Z",
-"type": "short",
-"title": "Ceres Power: Totale dichiarato (aggregato FCA)",
-"text": "short da 21.57% a 21.83% (21.83%, FCA, 2026-11-26)",
-"date": "2026-11-26",
-"important": true,
-"link": "#/t/CWR.L"
-},
-{
-"id": "short-FCA-GB00BKDTK925-Totale dichiarato (aggregato FCA)-2026-11-26-4.84",
-"ts": "2026-11-27T12:45:32Z",
-"type": "short",
-"title": "Trainline: Totale dichiarato (aggregato FCA)",
-"text": "short da 4.65% a 4.84% (4.84%, FCA, 2026-11-26)",
-"date": "2026-11-26",
-"important": true,
-"link": "#/t/TRN.L"
-},
-{
-"id": "short-FCA-GB00B8C3BL03-Totale dichiarato (aggregato FCA)-2026-11-17-0.54",
-"ts": "2026-11-26T17:05:33Z",
-"type": "short",
-"title": "Sage Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 0.74% a 0.54% (0.54%, FCA, 2026-11-17)",
-"date": "2026-11-17",
-"important": false,
-"link": "#/t/SGE.L"
-},
-{
-"id": "short-FCA-GB00B0LCW083-Totale dichiarato (aggregato FCA)-2026-11-17-1.67",
-"ts": "2026-11-26T17:05:33Z",
-"type": "short",
-"title": "Hikma Pharmaceuticals: Totale dichiarato (aggregato FCA)",
-"text": "short da 1.87% a 1.67% (1.67%, FCA, 2026-11-17)",
-"date": "2026-11-17",
-"important": true,
-"link": "#/t/HIK.L"
 }
 ]
