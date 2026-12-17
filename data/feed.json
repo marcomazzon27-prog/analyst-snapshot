@@ -1,5 +1,65 @@
 [
 {
+"id": "short-CONSOB-IT0004056880-Ilex Capital Partners (UK) LLP-2026-12-16-0.72",
+"ts": "2026-12-17T19:48:10Z",
+"type": "short",
+"title": "Amplifon: Ilex Capital Partners (UK) LLP",
+"text": "short da 0.51% a 0.72% (0.72%, CONSOB, 2026-12-16)",
+"date": "2026-12-16",
+"important": false,
+"link": "#/t/AMP.MI"
+},
+{
+"id": "short-CONSOB-IT0005090300-JPMorgan Asset Management (UK) Limited-2026-12-16-0.71",
+"ts": "2026-12-17T19:48:10Z",
+"type": "short",
+"title": "INWIT: JPMorgan Asset Management (UK) Limited",
+"text": "short da 0.84% a 0.71% (0.71%, CONSOB, 2026-12-16)",
+"date": "2026-12-16",
+"important": false,
+"link": "#/t/INW.MI"
+},
+{
+"id": "short-CONSOB-IT0004965148-Ilex Capital Partners (UK) LLP-2026-12-16-1.78",
+"ts": "2026-12-17T19:48:10Z",
+"type": "short",
+"title": "Moncler: Ilex Capital Partners (UK) LLP",
+"text": "short da 1.96% a 1.78% (1.78%, CONSOB, 2026-12-16)",
+"date": "2026-12-16",
+"important": true,
+"link": "#/t/MONC.MI"
+},
+{
+"id": "short-CONSOB-NL00150001Q9-Two Sigma Investments, LP-2026-12-16-1.16",
+"ts": "2026-12-17T19:48:10Z",
+"type": "short",
+"title": "Stellantis: Two Sigma Investments, LP",
+"text": "short da 1.02% a 1.16% (1.16%, CONSOB, 2026-12-16)",
+"date": "2026-12-16",
+"important": true,
+"link": "#/t/STLAM.MI"
+},
+{
+"id": "short-CONSOB-IT0005119810-Two Sigma Investments, LP-2026-12-16-0.49",
+"ts": "2026-12-17T19:48:10Z",
+"type": "short",
+"title": "Avio: Two Sigma Investments, LP",
+"text": "short da 0.58% a 0.49% (0.49%, CONSOB, 2026-12-16)",
+"date": "2026-12-16",
+"important": false,
+"link": "#/t/AVIO.MI"
+},
+{
+"id": "short-CONSOB-IT0004764699-Boldhaven Management LLP-2026-12-16-0.84",
+"ts": "2026-12-17T19:48:10Z",
+"type": "short",
+"title": "Brunello Cucinelli: Boldhaven Management LLP",
+"text": "short da 1.00% a 0.84% (0.84%, CONSOB, 2026-12-16)",
+"date": "2026-12-16",
+"important": false,
+"link": "#/t/BC.MI"
+},
+{
 "id": "short-FCA-GB00B62G9D36-Totale dichiarato (aggregato FCA)-2026-12-04-1.25",
 "ts": "2026-12-17T13:28:08Z",
 "type": "short",
@@ -4938,65 +4998,5 @@
 "date": "2026-11-30",
 "important": true,
 "link": "#/t/VSVS.L"
-},
-{
-"id": "short-FCA-GB00B3MBS747-Totale dichiarato (aggregato FCA)-2026-11-30-10.49",
-"ts": "2026-12-03T02:39:47Z",
-"type": "short",
-"title": "Ocado Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 10.40% a 10.49% (10.49%, FCA, 2026-11-30)",
-"date": "2026-11-30",
-"important": true,
-"link": "#/t/OCDO.L"
-},
-{
-"id": "short-FCA-GB00B01QGK86-Totale dichiarato (aggregato FCA)-2026-11-30-2.37",
-"ts": "2026-12-03T02:39:47Z",
-"type": "short",
-"title": "NCC Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 2.45% a 2.37% (2.37%, FCA, 2026-11-30)",
-"date": "2026-11-30",
-"important": true,
-"link": "#/t/NCC.L"
-},
-{
-"id": "short-FCA-GB00BKDTK925-Totale dichiarato (aggregato FCA)-2026-11-30-5.14",
-"ts": "2026-12-03T02:39:47Z",
-"type": "short",
-"title": "Trainline: Totale dichiarato (aggregato FCA)",
-"text": "short da 4.94% a 5.14% (5.14%, FCA, 2026-11-30)",
-"date": "2026-11-30",
-"important": true,
-"link": "#/t/TRN.L"
-},
-{
-"id": "short-FCA-GB0001367019-Totale dichiarato (aggregato FCA)-2026-11-30-4.13",
-"ts": "2026-12-03T02:39:47Z",
-"type": "short",
-"title": "British Land: Totale dichiarato (aggregato FCA)",
-"text": "short da 4.34% a 4.13% (4.13%, FCA, 2026-11-30)",
-"date": "2026-11-30",
-"important": true,
-"link": "#/t/BLND.L"
-},
-{
-"id": "short-FCA-GB00B0744B38-Totale dichiarato (aggregato FCA)-2026-11-30-4.05",
-"ts": "2026-12-03T02:39:47Z",
-"type": "short",
-"title": "Bunzl: Totale dichiarato (aggregato FCA)",
-"text": "short da 3.87% a 4.05% (4.05%, FCA, 2026-11-30)",
-"date": "2026-11-30",
-"important": true,
-"link": "#/t/BNZL.L"
-},
-{
-"id": "short-FCA-GB0008782301-Totale dichiarato (aggregato FCA)-2026-11-30-9.85",
-"ts": "2026-12-03T02:39:47Z",
-"type": "short",
-"title": "Taylor Wimpey: Totale dichiarato (aggregato FCA)",
-"text": "short da 9.97% a 9.85% (9.85%, FCA, 2026-11-30)",
-"date": "2026-11-30",
-"important": true,
-"link": "#/t/TW.L"
 }
 ]
