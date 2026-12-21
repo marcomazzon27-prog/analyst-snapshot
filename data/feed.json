@@ -4630,16 +4630,6 @@
 "link": "#/t/LDO.MI"
 },
 {
-"id": "short-FCA-GB0009292243-Totale dichiarato (aggregato FCA)-2026-11-20-0.68",
-"ts": "2026-12-04T04:33:30Z",
-"type": "short",
-"title": "Victrex: Totale dichiarato (aggregato FCA)",
-"text": "short da 1.36% a 0.68% (0.68%, FCA, 2026-11-20)",
-"date": "2026-11-20",
-"important": true,
-"link": "#/t/VCT.L"
-},
-{
 "id": "short-FCA-GB0001367019-Totale dichiarato (aggregato FCA)-2026-11-25-3.93",
 "ts": "2026-12-04T04:33:30Z",
 "type": "short",
