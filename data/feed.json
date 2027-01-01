@@ -1,5 +1,35 @@
 [
 {
+"id": "short-FCA-GB0033195214-Totale dichiarato (aggregato FCA)-2026-12-23-10.99",
+"ts": "2027-01-01T07:15:33Z",
+"type": "short",
+"title": "Kingfisher plc: Totale dichiarato (aggregato FCA)",
+"text": "short da 11.07% a 10.99% (10.99%, FCA, 2026-12-23)",
+"date": "2026-12-23",
+"important": true,
+"link": "#/t/KGF.L"
+},
+{
+"id": "short-FCA-GB0030913577-Totale dichiarato (aggregato FCA)-2026-12-23-1.94",
+"ts": "2027-01-01T07:15:33Z",
+"type": "short",
+"title": "BT Group: Totale dichiarato (aggregato FCA)",
+"text": "short da 1.85% a 1.94% (1.94%, FCA, 2026-12-23)",
+"date": "2026-12-23",
+"important": true,
+"link": "#/t/BT-A.L"
+},
+{
+"id": "short-FCA-GB00BG5KQW09-Totale dichiarato (aggregato FCA)-2026-12-29-22.77",
+"ts": "2027-01-01T07:15:33Z",
+"type": "short",
+"title": "Ceres Power: Totale dichiarato (aggregato FCA)",
+"text": "short da 23.12% a 22.77% (22.77%, FCA, 2026-12-29)",
+"date": "2026-12-29",
+"important": true,
+"link": "#/t/CWR.L"
+},
+{
 "id": "short-FCA-GB00BG12Y042-Totale dichiarato (aggregato FCA)-2026-12-18-5.07",
 "ts": "2026-12-31T23:44:02Z",
 "type": "short",
@@ -4150,16 +4180,6 @@
 "link": "#/t/TEP.PA"
 },
 {
-"id": "short-FCA-GB00B1ZBKY84-Totale dichiarato (aggregato FCA)-2026-12-01-2.28",
-"ts": "2026-12-14T14:31:13Z",
-"type": "short",
-"title": "MONY Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 2.48% a 2.28% (2.28%, FCA, 2026-12-01)",
-"date": "2026-12-01",
-"important": true,
-"link": "#/t/MONY.L"
-},
-{
 "id": "short-FCA-GB00B02J6398-Totale dichiarato (aggregato FCA)-2026-12-04-1.78",
 "ts": "2026-12-14T14:31:13Z",
 "type": "short",
@@ -4978,25 +4998,5 @@
 "date": "2026-12-09",
 "important": false,
 "link": "#/t/TEP.PA"
-},
-{
-"id": "short-CONSOB-IT0005541336-Capital Fund Management SA-2026-12-10-1.7",
-"ts": "2026-12-11T23:44:46Z",
-"type": "short",
-"title": "Lottomatica Group: Capital Fund Management SA",
-"text": "short da 1.61% a 1.70% (1.70%, CONSOB, 2026-12-10)",
-"date": "2026-12-10",
-"important": true,
-"link": "#/t/LTMC.MI"
-},
-{
-"id": "short-FCA-GB00B45C9X44-Totale dichiarato (aggregato FCA)-2026-12-10-10.08",
-"ts": "2026-12-11T23:44:46Z",
-"type": "short",
-"title": "Chemring Group: Totale dichiarato (aggregato FCA)",
-"text": "short da 9.88% a 10.08% (10.08%, FCA, 2026-12-10)",
-"date": "2026-12-10",
-"important": true,
-"link": "#/t/CHG.L"
 }
 ]
